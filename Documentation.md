@@ -17,4 +17,10 @@ Source Code:
 
 Photos:
 
+Run the project by a TA
+Documentation
+Presentation
+Add speaker noise to the code when it hits a wall
+
+
 Videos:
