@@ -1,26 +1,39 @@
-Member Names: Vishnu Sivampeta, Andrew Liu
+# Members 
+Vishnu Sivampeta, Andrew Liu
 
-Parts List:
+# Parts List
+Adafruit Bluefruit LE UART Friend BLE https://www.adafruit.com/product/2479
 
 Sparkfun mpr121 capacitive keypad
-HC-SR04 Ultrasonic Sensor
-H-Bridge Driver
-2 DC Brushless Motors 
-2 65mm rubber wheels
-Shadow Chassis
-SparkFun Mono Audio Amp Breakout TPA2005D1
-PCB Mount speaker
 
-Schematic
+HC-SR04 Ultrasonic Sensor https://www.sparkfun.com/products/15569
 
-Source Code:
+Dual TB6612FNG Motor Driver https://www.sparkfun.com/products/14450
 
-Photos:
+DC Barrel Jack Adapter https://www.sparkfun.com/products/10811
 
-Run the project by a TA
-Documentation
-Presentation
-Add speaker noise to the code when it hits a wall
+2 DC Motors https://www.sparkfun.com/products/13302
 
+2 65mm rubber wheels https://www.sparkfun.com/products/13259
 
-Videos:
+Shadow Chassis https://www.sparkfun.com/products/13301
+
+SparkFun Mono Audio Amp Breakout TPA2005D1 https://www.sparkfun.com/products/11044
+
+PCB Mount speaker https://www.sparkfun.com/products/11089
+
+10K Potentiometer https://www.sparkfun.com/products/9806
+
+1000uF 25V Capacitor https://www.sparkfun.com/products/8982
+
+Battery Holder https://www.sparkfun.com/products/552
+
+# Schematic
+
+# Source Code
+
+# Photos
+
+# Videos
+
+# Presentation
